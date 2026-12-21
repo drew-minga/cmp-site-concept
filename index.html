@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crystal Marie Photography | Website concept for review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --surface:#FCFBF8; --surface-alt:#DCE7EE; --accent:#D4AB52; --accent-soft:#EBDDB5;
+  --accent-text:#4F7391; --on-accent:#1F2A33; --ink:#1F2A33; --ink-muted:#56636E; --rule:#BFCFDA;
+  --display:Fraunces,Georgia,serif; --body:'DM Sans','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--surface);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;letter-spacing:-0.025em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1248px;margin:0 auto;padding:0 24px}
+.review-bar{background:var(--ink);color:#EEF3F7;font-size:14px;text-align:center;padding:10px 24px}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500;padding:16px 32px;border-radius:2px}
+.btn:hover{background:#C99B3F}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent-text);outline-offset:3px}
+.btn-quiet{display:inline-block;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;padding:14px 28px;border-radius:2px}
+header.nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;gap:24px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.mono{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--surface);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:300;font-size:18px}
+.brand b{display:block;font-weight:400;font-size:13px;letter-spacing:.3em;text-transform:uppercase;line-height:1}
+.brand i{font-family:var(--display);font-size:16px;color:var(--accent-text);line-height:1.1}
+nav.links{display:flex;align-items:center;gap:32px}
+nav.links a{text-decoration:none;color:var(--ink-muted)}
+nav.links a.btn{color:var(--on-accent);padding:12px 24px}
+.hero{display:grid;grid-template-columns:6fr 6fr;gap:64px;align-items:center;padding:48px 0 96px}
+.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.0}
+.hero p.lede{font-size:20px;color:var(--ink-muted);max-width:520px;margin-top:32px}
+.hero .cta{display:flex;align-items:center;gap:32px;margin-top:32px;flex-wrap:wrap}
+.hero .cta a.text{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--rule)}
+.arches{position:relative;min-height:560px}
+.ph{background:linear-gradient(170deg,#E3EDF3 0%,#B7CCDA 100%);display:flex;align-items:flex-end;justify-content:center;padding:0 16px 20px;color:#2F4A5E;font-size:14px;text-align:center}
+.ph.warm{background:linear-gradient(170deg,#F2E6C4 0%,#E2CD92 100%);color:#4A3E1C}
+.arch-lg{position:absolute;right:0;top:0;width:min(78%,420px);aspect-ratio:3/4.4;border-radius:999px 999px 0 0}
+.arch-lg{padding-left:34%}
+.arch-sm{position:absolute;left:0;bottom:0;width:min(40%,200px);aspect-ratio:3/4;border-radius:999px 999px 0 0;border:10px solid var(--surface)}
+.stamp{position:absolute;left:8%;top:14%;width:132px;height:132px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);text-align:center;line-height:1.15}
+.stamp b{font-family:var(--display);font-weight:400;font-size:36px;letter-spacing:-0.02em}
+.stamp span{font-size:13px;max-width:92px}
+section.sec{padding:96px 0}
+.sessions{background:var(--surface-alt)}
+.sessions .grid{display:grid;grid-template-columns:4fr 8fr;gap:64px;align-items:start}
+.sessions h2,.portfolio h2,.about h2,.faq h2{font-size:clamp(36px,4.4vw,56px);line-height:1.05}
+.sessions .intro p{color:var(--ink-muted);max-width:320px;margin-top:24px}
+.steps{margin-top:32px;padding-top:32px;border-top:1px solid var(--rule)}
+.steps h3{font-size:28px;line-height:1.1;margin-bottom:24px}
+.step{display:flex;gap:16px;align-items:baseline;margin-bottom:20px}
+.step .n{flex:0 0 32px;font-family:var(--display);font-size:40px;line-height:1;color:var(--accent-text)}
+.step b{display:block;font-weight:500}
+.step span.d{color:var(--ink-muted)}
+.menu{background:var(--surface);border:1px solid var(--rule);border-radius:2px;padding:24px 48px}
+.row{padding:20px 0}
+.row .line{display:flex;align-items:baseline;gap:16px}
+.row .name{font-family:var(--display);font-size:28px;line-height:1.2;letter-spacing:-0.01em}
+.row .dots{flex:1;border-bottom:2px dotted var(--rule);min-width:16px}
+.row .price{font-family:var(--display);font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}
+.row .price.ask{font-style:italic;color:var(--accent-text)}
+.row .sub{margin-top:4px;color:var(--ink-muted)}
+.portfolio .head{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-bottom:48px}
+.cats{display:flex;gap:28px;flex-wrap:wrap;font-family:var(--display);font-size:20px}
+.cats span{border-bottom:1px solid var(--rule);padding-bottom:4px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;align-items:start}
+.pgrid figure{margin:0}
+.pgrid .ph{aspect-ratio:3/4.3;border-radius:999px 999px 0 0}
+.pgrid figure:nth-child(2){margin-top:64px}
+.pgrid figcaption{font-family:var(--display);font-size:24px;margin-top:16px}
+.reviews{padding:32px 0 96px}
+.reviews .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.big{font-family:var(--display);font-size:clamp(120px,15vw,200px);line-height:.8;letter-spacing:-0.05em;color:var(--accent-text)}
+.reviews .big+p{font-size:20px;line-height:1.4;max-width:340px;margin-top:16px}
+blockquote{margin:0}
+.q1{font-family:var(--display);font-size:clamp(30px,3.6vw,48px);line-height:1.1;letter-spacing:-0.02em}
+cite{display:block;font-style:normal;font-size:14px;color:var(--ink-muted);margin-top:12px}
+.q2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
+.q2 figure{margin:0;border-top:1px solid var(--rule);padding-top:24px}
+.q2 blockquote{font-family:var(--display);font-size:24px;line-height:1.3}
+.about .grid{display:grid;grid-template-columns:4fr 8fr;gap:96px;align-items:center}
+.about .ph{max-width:400px;aspect-ratio:3/4.1;border-radius:999px 999px 0 0}
+.about .copy{display:flex;flex-direction:column;gap:24px;max-width:620px}
+.about .lead{font-size:20px}
+.about .small{color:var(--ink-muted)}
+.pull{border-left:3px solid var(--accent);padding-left:24px}
+.pull blockquote{font-family:var(--display);font-style:italic;font-size:32px;line-height:1.2;letter-spacing:-0.015em}
+.stat{display:flex;align-items:center;gap:24px}
+.stat b{font-family:var(--display);font-weight:400;font-size:88px;line-height:.9;letter-spacing:-0.04em;color:var(--accent-text)}
+.stat span{color:var(--ink-muted);max-width:260px}
+.faq .grid{display:grid;grid-template-columns:4fr 8fr;gap:96px;align-items:start}
+.faq .intro p{color:var(--ink-muted);margin-top:16px;max-width:300px}
+.qa{border-top:1px solid var(--rule);padding:24px 0}
+.qa:last-child{border-bottom:1px solid var(--rule)}
+.qa h3{font-size:24px;line-height:1.25;letter-spacing:0}
+.qa p{color:var(--ink-muted);margin-top:8px;max-width:620px}
+.qa p.todo{font-style:italic;color:var(--accent-text)}
+.gifts{background:var(--accent-soft);padding:96px 0}
+.gifts .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.gifts h2{font-size:40px;line-height:1.1;letter-spacing:-0.02em}
+.gifts p{margin:16px 0 24px;max-width:420px}
+footer.contact{background:var(--ink);color:#EEF3F7;padding:96px 0}
+footer .grid{display:grid;grid-template-columns:6fr 6fr;gap:64px;align-items:start}
+footer h2{font-size:clamp(40px,5vw,64px);line-height:1.02;color:#fff;margin:32px 0}
+.dets{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.dets small{display:block;font-size:14px;color:#A9B8C4;margin-bottom:4px}
+.dets .mut{color:#A9B8C4}
+footer a{color:#fff}
+.note{font-size:14px;color:#A9B8C4;margin-top:64px;border-top:1px solid #3A4753;padding-top:24px}
+@media (max-width:900px){
+  nav.links a:not(.btn){display:none}
+  .hero,.sessions .grid,.reviews .grid,.about .grid,.faq .grid,.gifts .grid,footer .grid{grid-template-columns:1fr;gap:40px}
+  .hero{padding:24px 0 64px}
+  .arches{min-height:520px;max-width:420px}
+  section.sec{padding:64px 0}
+  .menu{padding:8px 20px}
+  .row .name,.row .price{font-size:22px}
+  .row{padding:16px 0}
+  .pgrid{grid-template-columns:1fr 1fr;gap:16px}
+  .pgrid figure:nth-child(2){margin-top:32px}
+  .pgrid figure:nth-child(3){display:none}
+  .pgrid figcaption{font-size:18px}
+  .q2{grid-template-columns:1fr}
+  .about .grid{gap:32px}
+  .about .ph{max-width:220px}
+  .stat b{font-size:56px}
+  .pull blockquote{font-size:24px}
+  .dets{grid-template-columns:1fr}
+}
+@media (max-width:420px){ .brand b{font-size:11px} .brand i{font-size:14px} header.nav{padding:16px 0} nav.links a.btn{padding:10px 14px;font-size:14px} .stamp{width:108px;height:108px} .stamp b{font-size:28px} .stamp span{font-size:11px} }
+</style>
+</head>
+<body>
+<div class="review-bar">Website concept for review. Photos are placeholders and some answers are still to come. Not the live site.</div>
+
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="#top"><span class="mono">C|M</span><span><b>Crystal Marie</b><i>Photography</i></span></a>
+    <nav class="links">
+      <a href="#sessions">Sessions</a><a href="#portfolio">Portfolio</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      <a class="btn" href="https://crystalmariephotography.setmore.com/book">Book a session</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div>
+      <h1>Unhurried portraits for years that change fast.</h1>
+      <p class="lede">Photographer serving the Jackson Metro Area. Newborn, family, maternity, milestone, senior and wedding sessions, led with patience and grace.</p>
+      <div class="cta"><a class="btn" href="https://crystalmariephotography.setmore.com/book">Book a session</a><a class="text" href="#sessions">See sessions and prices</a></div>
+    </div>
+    <div class="arches" aria-hidden="true">
+      <div class="ph arch-lg">Photo placeholder: newborn</div>
+      <div class="ph warm arch-sm">Photo placeholder</div>
+      <div class="stamp"><b>100%</b><span>recommend, 291 reviews</span></div>
+    </div>
+  </section>
+</div>
+
+<section class="sec sessions" id="sessions">
+  <div class="wrap grid">
+    <div class="intro">
+      <h2>Sessions and prices</h2>
+      <p>Pick a session, choose a time and pay online on Crystal's booking page. Not sure which fits? Ask before you book.</p>
+      <div class="steps">
+        <h3>How booking works</h3>
+        <div class="step"><span class="n">1</span><div><b>Pick a session</b><span class="d">Choose from the menu, or ask about maternity and weddings.</span></div></div>
+        <div class="step"><span class="n">2</span><div><b>Choose a time</b><span class="d">Pick an open time on Crystal's booking page.</span></div></div>
+        <div class="step"><span class="n">3</span><div><b>Pay online</b><span class="d">Online payment is available when you book.</span></div></div>
+      </div>
+      <a class="btn" style="margin-top:16px" href="https://crystalmariephotography.setmore.com/book">Book a session</a>
+    </div>
+    <div class="menu">
+      <div class="row"><div class="line"><span class="name">Mini session</span><span class="dots"></span><span class="price">$250</span></div><div class="sub">Up to 30 minutes</div></div>
+      <div class="row"><div class="line"><span class="name">Simple cake smash</span><span class="dots"></span><span class="price">$299</span></div><div class="sub">30 minutes. Minimal decor and a plain white cake</div></div>
+      <div class="row"><div class="line"><span class="name">One-hour session</span><span class="dots"></span><span class="price">$350</span></div><div class="sub">Up to 1 hour</div></div>
+      <div class="row"><div class="line"><span class="name">Full smash cake and milestone</span><span class="dots"></span><span class="price">$399</span></div><div class="sub">Up to 1 hour</div></div>
+      <div class="row"><div class="line"><span class="name">Newborn session</span><span class="dots"></span><span class="price">$399</span></div><div class="sub">Approximately 1 to 2 hours</div></div>
+      <div class="row"><div class="line"><span class="name">Senior session</span><span class="dots"></span><span class="price">$399</span></div><div class="sub">Up to 2 hours</div></div>
+      <div class="row"><div class="line"><span class="name">Maternity and wedding</span><span class="dots"></span><span class="price ask">Inquire</span></div><div class="sub">Contact Crystal for details and pricing</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec portfolio" id="portfolio">
+  <div class="wrap">
+    <div class="head">
+      <h2>Portfolio</h2>
+      <div class="cats"><span>Newborn</span><span>Maternity</span><span>Milestones</span><span>Family</span><span>Seniors</span><span>Weddings</span></div>
+    </div>
+    <div class="pgrid" aria-hidden="true">
+      <figure><div class="ph">Photo placeholder</div><figcaption>Maternity</figcaption></figure>
+      <figure><div class="ph warm">Photo placeholder</div><figcaption>Milestones</figcaption></figure>
+      <figure><div class="ph">Photo placeholder</div><figcaption>Portraits</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap grid">
+    <div><div class="big">291</div><p>reviews on Facebook, 100% recommend. Another 59 on her booking page average 5.0.</p></div>
+    <div>
+      <figure style="margin:0"><blockquote class="q1">&ldquo;Absolutely blown away by Crystal Marie's work!&rdquo;</blockquote><cite>Alena S.</cite></figure>
+      <div class="q2">
+        <figure><blockquote>&ldquo;Crystal did amazing with my tired fussy two year old during our newborn session.&rdquo;</blockquote><cite>Victoria</cite></figure>
+        <figure><blockquote>&ldquo;Crystal was AWESOME!! She was so patient with my children&hellip;&rdquo;</blockquote><cite>La'Chyra B.</cite></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about" style="padding-top:32px">
+  <div class="wrap grid">
+    <div class="ph" aria-hidden="true">Portrait of Crystal: placeholder</div>
+    <div class="copy">
+      <h2>Meet Crystal</h2>
+      <p class="lead">Crystal is a Mississippi-based photographer and a mother of six. Her studio is a relaxed, safe space, and she leads every session with patience and grace.</p>
+      <p class="small">She photographs newborns, families, maternity, milestones, seniors and weddings. Reviewers mention how patient she is with children.</p>
+      <div class="pull"><blockquote>&ldquo;Looking for a photographer who feels more like family?&rdquo;</blockquote><cite>Crystal, on Facebook</cite></div>
+      <div class="stat"><b>1,009</b><span>galleries delivered in 2026: 722 full sessions and 287 mini sessions.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" style="padding-top:32px">
+  <div class="wrap grid">
+    <div class="intro"><h2>Questions</h2><p>Still unsure? Call or message Crystal at (601) 507-2310.</p></div>
+    <div>
+      <div class="qa"><h3>Where do you photograph?</h3><p>Crystal serves the Jackson Metro Area.</p></div>
+      <div class="qa"><h3>How do I book and pay?</h3><p>Choose a session on her booking page, pick an open time and pay online.</p></div>
+      <div class="qa"><h3>When can I book?</h3><p>Monday to Friday, 11 AM to 6 PM. Closed Sunday.</p></div>
+      <div class="qa"><h3>Do you offer gift certificates?</h3><p>Crystal has offered them on her Facebook page. Ask her what is available now.</p></div>
+      <div class="qa"><h3>How many photos will I get, and when?</h3><p class="todo">Answer to come from Crystal.</p></div>
+      <div class="qa"><h3>What should we wear?</h3><p class="todo">Answer to come from Crystal.</p></div>
+      <div class="qa"><h3>What if I need to reschedule?</h3><p class="todo">Answer to come from Crystal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gifts">
+  <div class="wrap grid">
+    <div><h2>Give the gift of a session</h2><p>For a new parent, a growing family or a graduating senior. Ask Crystal about gift certificates.</p><a class="btn-quiet" href="tel:6015072310">Ask about gift certificates</a></div>
+    <div><h2>Get early access</h2><p>Subscribe on Facebook for early access to sales and sign-ups, and exclusive discounts.</p><a class="btn-quiet" href="https://www.facebook.com/CrystalMariePhoto">Subscribe on Facebook</a></div>
+  </div>
+</section>
+
+<footer class="contact" id="contact">
+  <div class="wrap grid">
+    <div><span class="mono" style="background:#fff;color:var(--ink)">C|M</span><h2>Ready when you are.</h2><a class="btn" href="https://crystalmariephotography.setmore.com/book">Book a session</a></div>
+    <div class="dets">
+      <div><small>Phone</small><a href="tel:6015072310">(601) 507-2310</a></div>
+      <div><small>Email</small><a href="mailto:crystalmphoto@icloud.com">crystalmphoto@icloud.com</a></div>
+      <div><small>Serving</small>The Jackson Metro Area</div>
+      <div><small>Hours</small>Monday to Friday, 11 AM to 6 PM<div class="mut">Closed Sunday</div></div>
+      <div><small>Facebook</small><a href="https://www.facebook.com/CrystalMariePhoto">facebook.com/CrystalMariePhoto</a> (22K followers)</div>
+      <div><small>All her links</small><a href="https://linktr.ee/crystalphotosu">linktr.ee/crystalphotosu</a></div>
+    </div>
+  </div>
+  <div class="wrap"><p class="note">Concept design for review. Content comes from Crystal's public booking page and Facebook page. Photos are placeholders until she approves which images to use.</p></div>
+</footer>
+</body>
+</html>
